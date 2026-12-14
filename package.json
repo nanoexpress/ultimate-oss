@@ -57,7 +57,7 @@
     "@commitlint/config-conventional": "^21.3.0",
     "@ls-lint/ls-lint": "^2.3.2",
     "@types/debug": "^4.1.13",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "lefthook": "^2.3.2",
     "release-me-sh": "^0.12.3",
     "rumdl": "^0.4.1",
