@@ -58,7 +58,7 @@
     "@ls-lint/ls-lint": "^2.3.2",
     "@types/debug": "^4.1.13",
     "@types/node": "^26.6.12",
-    "lefthook": "^2.3.2",
+    "lefthook": "^2.3.3",
     "release-me-sh": "^0.12.3",
     "rumdl": "^0.4.1",
     "typescript": "^7.0.2"
